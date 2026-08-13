@@ -52,6 +52,13 @@ a { color: inherit; text-decoration: none; }
 .stat-num { font-size: 30px; font-weight: 800; color: var(--blue-dark); }
 .stat-label { font-size: 13px; color: var(--muted); margin-top: 2px; }
 
+/* Trust bar (ChileCompra) */
+.trust-bar { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 22px 0; }
+.trust-bar-inner { display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap; text-align: center; }
+.trust-logo { height: 40px; width: auto; }
+.trust-bar-inner p { margin: 0; font-size: 14.5px; color: var(--text); }
+.trust-bar-inner p strong { color: var(--blue-dark); }
+
 /* Sections */
 .section { padding: 76px 0; }
 .section-alt { background: var(--bg-alt); }
@@ -82,7 +89,7 @@ a { color: inherit; text-decoration: none; }
 .contacto-info h2 { font-size: 28px; margin: 10px 0 12px; color: var(--blue-dark); }
 .contact-list { margin-top: 28px; display: flex; flex-direction: column; gap: 18px; }
 .contact-label { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 700; margin-bottom: 3px; }
-.contact-value { font-size: 15px; color: var(--text); }
+.contact-value { font-size: 15px; color: var(--text); margin-top: 2px; }
 .contact-value a { color: var(--blue); font-weight: 600; }
 .contact-value a:hover { text-decoration: underline; }
 
